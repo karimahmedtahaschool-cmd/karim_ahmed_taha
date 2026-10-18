@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171711">
+  <meta name="description" content="جذورنا هويتنا - جذورنا مصرية وأحلامنا عالمية">
+  <title>جذورنا هويتنا | جذورنا مصرية وأحلامنا عالمية</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #c9a45c;
+      --gold-light: #e5cb91;
+      --black: #171711;
+      --cream: #fdf8ed;
+      --sand: #eee3ce;
+      --green: #425844;
+      --terracotta: #a85e43;
+      --text: #29271f;
+      --muted: #6e695d;
+      --white: #ffffff;
+      --radius: 22px;
+      --shadow: 0 12px 35px rgba(38,32,20,.09);
+      --container: 1180px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 95px;
+    }
+
+    body {
+      position: relative;
+      isolation: isolate;
+      font-family: "Cairo", sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.9;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(253,248,237,.86), rgba(253,248,237,.86)),
+        url("https://i.ibb.co/1tTYK18k/Egyptian-Roots-Global-Dreams.png");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    section {
+      position: relative;
+      padding: 85px 0;
+      scroll-margin-top: 85px;
+    }
+
+    .container {
+      width: min(var(--container), calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.45;
+    }
+
+    .section-heading {
+      max-width: 760px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--terracotta);
+      font-weight: 800;
+      font-size: .9rem;
+      margin-bottom: 12px;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      display: block;
+      width: 25px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 900;
+      color: var(--black);
+      margin-bottom: 15px;
+    }
+
+    .section-description {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      min-height: 50px;
+      padding: 12px 25px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: .25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--black);
+      box-shadow: 0 8px 22px rgba(201,164,92,.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+    }
+
+    .btn-outline {
+      border-color: rgba(201,164,92,.8);
+      color: var(--white);
+      background: rgba(255,255,255,.04);
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(23,23,17,.97);
+      border-bottom: 1px solid rgba(201,164,92,.25);
+      backdrop-filter: blur(14px);
+    }
+
+    .navbar {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--white);
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 76px;
+      height: 56px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 900;
+    }
+
+    .brand-tagline {
+      display: block;
+      color: #d1c6ad;
+      font-size: .7rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(12px, 2vw, 28px);
+      list-style: none;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      padding: 8px 0;
+      color: #f5efe3;
+      font-size: .87rem;
+      font-weight: 600;
+      transition: color .2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-light);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 45px;
+      height: 45px;
+      border: 1px solid rgba(201,164,92,.45);
+      border-radius: 12px;
+      color: var(--gold-light);
+      background: transparent;
+      font-size: 1.5rem;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 680px;
+      display: flex;
+      align-items: center;
+      padding: 85px 0 95px;
+      overflow: hidden;
+      color: var(--white);
+      background: linear-gradient(
+        115deg,
+        rgba(23,23,17,.98),
+        rgba(23,23,17,.91),
+        rgba(23,23,17,.83)
+      );
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 16px;
+      border: 1px solid rgba(201,164,92,.42);
+      border-radius: 999px;
+      background: rgba(201,164,92,.08);
+      color: var(--gold-light);
+      font-size: .88rem;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+
+    .hero-badge span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 5.3vw, 4.6rem);
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 .highlight {
+      display: block;
+      color: var(--gold-light);
+    }
+
+    .hero-description {
+      max-width: 650px;
+      color: #e0d9cb;
+      font-size: 1.1rem;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .hero-note {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 35px;
+      color: #d4c8b2;
+      font-size: .9rem;
+    }
+
+    .hero-note-line {
+      width: 40px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    .hero-art {
+      position: relative;
+      min-height: 380px;
+      display: grid;
+      place-items: center;
+    }
+
+    .art-circle {
+      position: absolute;
+      width: min(100%, 380px);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      border: 1px solid rgba(201,164,92,.55);
+      background: radial-gradient(
+        circle,
+        rgba(201,164,92,.13),
+        rgba(201,164,92,.02) 65%,
+        transparent 66%
+      );
+    }
+
+    .art-circle::before,
+    .art-circle::after {
+      content: "";
+      position: absolute;
+      border: 1px dashed rgba(201,164,92,.4);
+      border-radius: 50%;
+    }
+
+    .art-circle::before {
+      inset: 22px;
+    }
+
+    .art-circle::after {
+      inset: 48px;
+    }
+
+    .pyramid-art {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 380px;
+      filter: drop-shadow(0 15px 30px rgba(0,0,0,.2));
+    }
+
+    .art-caption {
+      position: absolute;
+      z-index: 2;
+      bottom: 2px;
+      right: 50%;
+      transform: translateX(50%);
+      width: max-content;
+      max-width: 90%;
+      text-align: center;
+      color: var(--gold-light);
+      font-size: .9rem;
+    }
+
+    /* Moving values */
+    .ticker {
+      overflow: hidden;
+      background: var(--gold);
+      color: var(--black);
+      padding: 13px 0;
+    }
+
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerMove 35s linear infinite;
+    }
+
+    .ticker-content {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      gap: 35px;
+      padding-inline: 18px;
+      font-size: .95rem;
+      font-weight: 900;
+    }
+
+    .ticker-content span::after {
+      content: "✦";
+      margin-right: 35px;
+      color: #6b4a16;
+    }
+
+    @keyframes tickerMove {
+      from { transform: translateX(0); }
+      to { transform: translateX(50%); }
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .about-visual {
+      position: relative;
+      min-height: 370px;
+      display: grid;
+      place-items: center;
+      padding: 35px;
+      overflow: hidden;
+      border-radius: 30px;
+      background: linear-gradient(145deg, #425844, #223024);
+      box-shadow: var(--shadow);
+    }
+
+    .about-visual::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(229,203,145,.45);
+      border-radius: 22px;
+    }
+
+    .about-visual-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      color: var(--white);
+    }
+
+    .about-symbol {
+      font-size: 4.3rem;
+      color: var(--gold-light);
+      margin-bottom: 15px;
+    }
+
+    .about-visual h3 {
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .about-visual p {
+      color: #e1e7dc;
+      max-width: 330px;
+      margin: 0 auto;
+    }
+
+    .about-content .section-title {
+      margin-bottom: 20px;
+    }
+
+    .about-content > p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .quote-card {
+      margin-top: 25px;
+      padding: 22px 25px;
+      border-right: 4px solid var(--gold);
+      border-radius: 12px;
+      background: rgba(255,255,255,.74);
+      box-shadow: 0 8px 25px rgba(38,32,20,.05);
+    }
+
+    .quote-card p {
+      color: var(--green);
+      font-size: 1.15rem;
+      font-weight: 900;
+    }
+
+    .quote-card span {
+      display: block;
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    /* Vision, mission and values */
+    .pillars {
+      background: rgba(238,227,206,.68);
+      border-top: 1px solid rgba(201,164,92,.15);
+      border-bottom: 1px solid rgba(201,164,92,.15);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .pillar-card {
+      padding: 32px 28px;
+      border: 1px solid rgba(201,164,92,.2);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.84);
+      box-shadow: var(--shadow);
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--gold);
+    }
+
+    .pillar-icon {
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      background: rgba(201,164,92,.16);
+      color: var(--terracotta);
+      font-size: 1.8rem;
+      margin-bottom: 22px;
+    }
+
+    .pillar-card h3 {
+      color: var(--black);
+      font-size: 1.3rem;
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+
+    .pillar-card p {
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    /* Student */
+    .student-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .student-visual {
+      position: relative;
+      min-height: 400px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border-radius: 28px;
+      background: linear-gradient(
+        145deg,
+        rgba(201,164,92,.18),
+        rgba(168,94,67,.15)
+      );
+      border: 1px solid rgba(201,164,92,.3);
+    }
+
+    .student-visual::before,
+    .student-visual::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(168,94,67,.25);
+      border-radius: 50%;
+    }
+
+    .student-visual::before {
+      width: 290px;
+      height: 290px;
+    }
+
+    .student-visual::after {
+      width: 220px;
+      height: 220px;
+    }
+
+    .student-emoji {
+      position: relative;
+      z-index: 1;
+      font-size: 7rem;
+    }
+
+    .student-label {
+      position: absolute;
+      z-index: 2;
+      bottom: 27px;
+      right: 50%;
+      transform: translateX(50%);
+      width: max-content;
+      max-width: 90%;
+      padding: 9px 20px;
+      border-radius: 999px;
+      background: var(--black);
+      color: var(--gold-light);
+      font-size: .9rem;
+      font-weight: 800;
+    }
+
+    .student-content .section-title {
+      margin-bottom: 15px;
+    }
+
+    .student-content > p {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .student-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px 22px;
+      list-style: none;
+    }
+
+    .student-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      font-weight: 700;
+      font-size: .93rem;
+    }
+
+    .check-icon {
+      flex-shrink: 0;
+      width: 25px;
+      height: 25px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: rgba(66,88,68,.12);
+      color: var(--green);
+      font-weight: 900;
+    }
+
+    /* Activities */
+    .activities {
+      background: rgba(238,227,206,.45);
+    }
+
+    .activities-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .activity-card {
+      overflow: hidden;
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.88);
+      border: 1px solid rgba(201,164,92,.2);
+      box-shadow: var(--shadow);
+      transition: transform .25s ease;
+    }
+
+    .activity-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .activity-visual {
+      min-height: 180px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(145deg, #eee3ce, #f9efdb);
+      font-size: 4rem;
+    }
+
+    .activity-body {
+      padding: 25px;
+    }
+
+    .activity-body h3 {
+      color: var(--black);
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .activity-body p {
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    /* Contact */
+    .contact-section {
+      background: linear-gradient(120deg, #24231c, #171711);
+      color: var(--white);
+    }
+
+    .contact-card {
+      max-width: 760px;
+      margin: auto;
+      text-align: center;
+      padding: 55px 25px;
+      border: 1px solid rgba(201,164,92,.3);
+      border-radius: 30px;
+      background: rgba(255,255,255,.035);
+    }
+
+    .contact-card .section-title {
+      color: var(--white);
+    }
+
+    .contact-card .section-description {
+      color: #ded6c6;
+      margin-bottom: 25px;
+    }
+
+    .contact-icon {
+      font-size: 3rem;
+      color: var(--gold-light);
+      margin-bottom: 12px;
+    }
+
+    .whatsapp-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 25px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--black);
+      font-weight: 900;
+      transition: .25s ease;
+    }
+
+    .whatsapp-link:hover {
+      transform: translateY(-3px);
+      background: var(--gold-light);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 30px 0;
+      background: #11110d;
+      color: #e8dfce;
+      border-top: 1px solid rgba(201,164,92,.25);
+    }
+
+    .footer-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-brand {
+      color: var(--gold-light);
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .footer-copy {
+      color: #c4b9a4;
+      font-size: .85rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    /* Back to top */
+    .back-to-top {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      z-index: 900;
+      width: 45px;
+      height: 45px;
+      border: 1px solid rgba(201,164,92,.6);
+      border-radius: 50%;
+      background: var(--black);
+      color: var(--gold-light);
+      font-size: 1.4rem;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: .25s ease;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 1000px) {
+      .hero-grid {
+        gap: 30px;
+      }
+
+      .about-grid,
+      .student-grid {
+        gap: 30px;
+      }
+
+      .nav-links {
+        gap: 13px;
+      }
+
+      .nav-links a {
+        font-size: .8rem;
+      }
+    }
+
+    @media (max-width: 800px) {
+      section {
+        padding: 65px 0;
+      }
+
+      .navbar {
+        min-height: 75px;
+      }
+
+      .brand-logo {
+        width: 62px;
+        height: 48px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 20px 18px;
+        background: rgba(23,23,17,.99);
+        border-bottom: 1px solid rgba(201,164,92,.3);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 12px 5px;
+        font-size: .95rem;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 65px 0;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .student-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-grid {
+        gap: 25px;
+      }
+
+      .hero-art {
+        min-height: 320px;
+      }
+
+      .pyramid-art {
+        max-width: 320px;
+      }
+
+      .about-visual {
+        min-height: 300px;
+      }
+
+      .student-visual {
+        min-height: 300px;
+      }
+
+      .pillars-grid,
+      .activities-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .container {
+        width: calc(100% - 28px);
+      }
+
+      .brand {
+        gap: 7px;
+      }
+
+      .brand-logo {
+        width: 52px;
+        height: 43px;
+      }
+
+      .brand-name {
+        font-size: .9rem;
+      }
+
+      .brand-tagline {
+        font-size: .61rem;
+      }
+
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+
+      .hero-description {
+        font-size: 1rem;
+      }
+
+      .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .pillars-grid,
+      .activities-grid,
+      .student-list {
+        grid-template-columns: 1fr;
+      }
+
+      .pillar-card {
+        padding: 25px 22px;
+      }
+
+      .contact-card {
+        padding: 40px 18px;
+      }
+
+      .footer-links {
+        gap: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="القائمة الرئيسية">
+
+        <a class="brand" href="#home" aria-label="جذورنا هويتنا - الرئيسية">
+          <img
+            class="brand-logo"
+            src="https://i.ibb.co/1tTYK18k/Egyptian-Roots-Global-Dreams.png"
+            alt="شعار جذورنا هويتنا"
+            width="76"
+            height="56"
+          >
+          <span>
+            <span class="brand-name">جذورنا هويتنا</span>
+            <span class="brand-tagline">جذورنا مصرية وأحلامنا عالمية</span>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >☰</button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">عن المبادرة</a></li>
+          <li><a href="#pillars">رؤيتنا ورسالتنا</a></li>
+          <li><a href="#activities">أنشطتنا</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- الرئيسية -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+
+          <div class="hero-copy reveal">
+            <div class="hero-badge">
+              <span></span>
+              مبادرة تعليمية لبناء الهوية
+            </div>
+
+            <h1>
+              جذورنا هويتنا
+              <span class="highlight">جذورنا مصرية وأحلامنا عالمية</span>
+            </h1>
+
+            <p class="hero-description">
+              نؤمن أن بناء المستقبل يبدأ من فهم الماضي والاعتزاز بالهوية.
+              نعمل على إعداد جيل يعرف جذوره المصرية، ويحافظ على تراثه،
+              وينطلق بثقة وإبداع نحو العالم.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#about">
+                اكتشف المبادرة <span aria-hidden="true">←</span>
+              </a>
+              <a class="btn btn-outline" href="#activities">
+                اكتشف أنشطتنا
+              </a>
+            </div>
+
+            <div class="hero-note">
+              <span class="hero-note-line"></span>
+              <span>نبني طالبًا عالميًا متجذرًا في هويته المصرية</span>
+            </div>
+          </div>
+
+          <div class="hero-art reveal" aria-label="رسم فني مستوحى من الحضارة المصرية">
+            <div class="art-circle"></div>
+
+            <svg
+              class="pyramid-art"
+              viewBox="0 0 400 350"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="أهرامات مصر تحت شمس ذهبية"
+            >
+              <defs>
+                <linearGradient id="sunGradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#E5CB91"/>
+                  <stop offset="100%" stop-color="#C9A45C"/>
+                </linearGradient>
+
+                <linearGradient id="pyramidGradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#E5CB91"/>
+                  <stop offset="100%" stop-color="#B38B43"/>
+                </linearGradient>
+              </defs>
+
+              <circle cx="200" cy="112" r="62" fill="url(#sunGradient)" opacity=".95"/>
+              <circle cx="200" cy="112" r="80" fill="none" stroke="#C9A45C" stroke-width="1" opacity=".5"/>
+
+              <path d="M24 285 L128 126 L232 285 Z" fill="url(#pyramidGradient)"/>
+              <path d="M128 126 L232 285 L145 285 Z" fill="#8E6B31" opacity=".5"/>
+
+              <path d="M145 285 L224 175 L303 285 Z" fill="#D5B66F"/>
+              <path d="M224 175 L303 285 L253 285 Z" fill="#9D793C" opacity=".65"/>
+
+              <path d="M0 290 Q100 275 200 290 T400 290 L400 350 L0 350 Z" fill="#C9A45C" opacity=".18"/>
+              <path d="M25 300 H375" stroke="#E5CB91" stroke-width="2" opacity=".7"/>
+              <path d="M80 315 H320" stroke="#C9A45C" stroke-width="1" opacity=".6"/>
+
+              <g fill="none" stroke="#E5CB91" stroke-width="1.5" opacity=".85">
+                <path d="M54 78 H87 V95 H54 Z"/>
+                <path d="M63 86 H78"/>
+                <path d="M315 86 H347 V103 H315 Z"/>
+                <path d="M323 94 H339"/>
+                <path d="M296 48 L307 37 L318 48"/>
+              </g>
+            </svg>
+
+            <div class="art-caption">حضارة عريقة · مستقبل بلا حدود</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط القيم -->
+    <div class="ticker" aria-label="قيم المبادرة">
+      <div class="ticker-track">
+        <div class="ticker-content">
+          <span>الهوية المصرية</span>
+          <span>الاعتزاز بالجذور</span>
+          <span>التعلم والإبداع</span>
+          <span>الانفتاح على العالم</span>
+          <span>المواطنة والمسؤولية</span>
+        </div>
+
+        <div class="ticker-content" aria-hidden="true">
+          <span>الهوية المصرية</span>
+          <span>الاعتزاز بالجذور</span>
+          <span>التعلم والإبداع</span>
+          <span>الانفتاح على العالم</span>
+          <span>المواطنة والمسؤولية</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- عن المبادرة -->
+    <section id="about">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-visual reveal">
+            <div class="about-visual-content">
+              <div class="about-symbol" aria-hidden="true">𓂀</div>
+              <h3>هويتنا أصل قوتنا</h3>
+              <p>
+                من حضارة مصر العريقة نستمد قيمنا، وبالعلم والمعرفة
+                نصنع مستقبلًا يليق بأجيالنا.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="eyebrow">مبادرة اتحاد طلاب المدرسة</span>
+            <h2 class="section-title">نبني المستقبل بجذور راسخة</h2>
+
+            <p>
+              «جذورنا هويتنا» مبادرة تربوية تهدف إلى تعزيز ارتباط الطلاب
+              بالهوية المصرية، وتعريفهم بتاريخ وطنهم وتراثه الثقافي
+              والحضاري، وربط هذا الاعتزاز بمهارات المستقبل.
+            </p>
+
+            <p>
+              نسعى إلى تقديم الهوية المصرية بصورة معاصرة وقريبة من الطلاب،
+              من خلال التعلم التفاعلي والأنشطة الثقافية والفنية والتجارب
+              التي تجعل التراث جزءًا حيًا من حياتهم اليومية.
+            </p>
+
+            <div class="quote-card">
+              <p>«بناء طالب عالمي متجذر»</p>
+              <span>هدفنا أن ينفتح الطالب على العالم دون أن يفقد هويته.</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- الرؤية والرسالة والقيم -->
+    <section class="pillars" id="pillars">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">ما الذي نؤمن به؟</span>
+          <h2 class="section-title">رؤيتنا ورسالتنا وقيمنا</h2>
+          <p class="section-description">
+            ثلاث ركائز توجه خطواتنا نحو جيل معتز بهويته، قادر على التعلم
+            والمشاركة وصناعة المستقبل.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">◎</div>
+            <h3>رؤيتنا</h3>
+            <p>
+              بناء جيل مصري واعٍ بهويته وتراثه، يمتلك الثقة والمعرفة
+              والمهارات التي تؤهله للمنافسة والتواصل مع العالم.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">✦</div>
+            <h3>رسالتنا</h3>
+            <p>
+              دمج الهوية المصرية في التجربة التعليمية من خلال أنشطة
+              مبتكرة وتفاعلية تربط الطلاب بتاريخهم وثقافتهم وحاضرهم.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">◇</div>
+            <h3>قيمنا</h3>
+            <p>
+              الانتماء، والاحترام، والإبداع، والمسؤولية، والتسامح،
+              والتعلم المستمر، والانفتاح الإيجابي على الثقافات الأخرى.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- أثر المبادرة على الطالب -->
+    <section id="student">
+      <div class="container">
+        <div class="student-grid">
+
+          <div class="student-visual reveal">
+            <div class="student-emoji" aria-hidden="true">🌍</div>
+            <div class="student-label">طالب عالمي متجذر</div>
+          </div>
+
+          <div class="student-content reveal">
+            <span class="eyebrow">أثرنا في الطالب</span>
+            <h2 class="section-title">نريد طالبًا يعرف من أين أتى وإلى أين يذهب</h2>
+
+            <p>
+              نطمح إلى أن يخرج الطالب من التجربة التعليمية وهو أكثر
+              وعيًا بهويته، وأكثر قدرة على التفكير والتعاون والتعبير
+              عن نفسه والتفاعل مع العالم.
+            </p>
+
+            <ul class="student-list">
+              <li><span class="check-icon">✓</span><span>معتز بهويته المصرية</span></li>
+              <li><span class="check-icon">✓</span><span>واعٍ بتاريخه وتراثه</span></li>
+              <li><span class="check-icon">✓</span><span>مبدع وقادر على التفكير</span></li>
+              <li><span class="check-icon">✓</span><span>منفتح على ثقافات العالم</span></li>
+              <li><span class="check-icon">✓</span><span>متعاون ويحترم الآخرين</span></li>
+              <li><span class="check-icon">✓</span><span>مسؤول تجاه مجتمعه</span></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- الأنشطة -->
+    <section class="activities" id="activities">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">نتعلم ونكتشف ونبدع</span>
+          <h2 class="section-title">أنشطة تصنع تجربة مختلفة</h2>
+          <p class="section-description">
+            نمنح الطلاب فرصة للتعرف على هويتهم من خلال أنشطة ممتعة
+            تجمع بين المعرفة والتجربة والعمل الجماعي.
+          </p>
+        </div>
+
+        <div class="activities-grid">
+
+          <article class="activity-card reveal">
+            <div class="activity-visual" aria-hidden="true">📚</div>
+            <div class="activity-body">
+              <h3>رحلات معرفية</h3>
+              <p>
+                أنشطة بحثية وحكايات تعليمية تساعد الطلاب على اكتشاف
+                تاريخ مصر ومعالمها وشخصياتها المؤثرة.
+              </p>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-visual" aria-hidden="true">🖌️</div>
+            <div class="activity-body">
+              <h3>ورش فنية وتراثية</h3>
+              <p>
+                تجارب عملية في الرسم والتصميم والزخارف والحرف
+                المستوحاة من عناصر التراث المصري.
+              </p>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-visual" aria-hidden="true">🤝</div>
+            <div class="activity-body">
+              <h3>مشروعات طلابية</h3>
+              <p>
+                مشروعات جماعية يقدم فيها الطلاب أفكارهم وأبحاثهم
+                ومبادراتهم للحفاظ على الهوية والتراث.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- التواصل -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-icon" aria-hidden="true">☏</div>
+          <span class="eyebrow">ابقوا على تواصل</span>
+          <h2 class="section-title">تواصل معنا</h2>
+
+          <p class="section-description">
+            تابعوا أخبار المبادرة وآخر الأنشطة والإعلانات من خلال قناة
+            <strong>الشهيد كريم احمد طه 🏫</strong> على واتساب.
+          </p>
+
+          <a
+            class="whatsapp-link"
+            href="https://whatsapp.com/channel/0029VbBuNcpEFeXq2yKnOT2R"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="متابعة قناة الشهيد كريم احمد طه على واتساب"
+          >
+            <span aria-hidden="true">◉</span>
+            تابعنا على واتساب
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+
+        <div>
+          <div class="footer-brand">جذورنا هويتنا</div>
+          <p class="footer-copy">جذورنا مصرية وأحلامنا عالمية</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">عن المبادرة</a></li>
+          <li><a href="#activities">أنشطتنا</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+
+        <p class="footer-copy">
+          © <span id="currentYear"></span> جميع الحقوق محفوظة
+        </p>
+
+      </div>
+    </div>
+  </footer>
+
+  <button
+    class="back-to-top"
+    id="backToTop"
+    type="button"
+    aria-label="العودة إلى أعلى الصفحة"
+    title="العودة للأعلى"
+  >↑</button>
+
+  <script>
+    "use strict";
+
+    /* قائمة الموبايل */
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    function closeMenu() {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "فتح القائمة");
+      menuToggle.textContent = "☰";
+    }
+
+    menuToggle.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("open");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "إغلاق القائمة" : "فتح القائمة"
+      );
+
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navLinks.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        const targetId = link.getAttribute("href").slice(1);
+        const target = document.getElementById(targetId);
+
+        if (!target) return;
+
+        event.preventDefault();
+        closeMenu();
+        target.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+
+        history.replaceState(null, "", "#" + targetId);
+      });
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        closeMenu();
+      }
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 800) {
+        closeMenu();
+      }
+    });
+
+    /* السنة الحالية */
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+    /* ظهور العناصر أثناء التمرير */
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver(
+        function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      revealElements.forEach(function (element) {
+        revealObserver.observe(element);
+      });
+    } else {
+      revealElements.forEach(function (element) {
+        element.classList.add("is-visible");
+      });
+    }
+
+    /* زر العودة للأعلى */
+    const backToTop = document.getElementById("backToTop");
+
+    function updateBackToTop() {
+      backToTop.classList.toggle("visible", window.scrollY > 450);
+    }
+
+    window.addEventListener("scroll", updateBackToTop, {
+      passive: true
+    });
+
+    updateBackToTop();
+
+    backToTop.addEventListener("click", function () {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+
+    /* تمييز القسم الظاهر في القائمة */
+    const sections = document.querySelectorAll("main section[id]");
+    const sectionLinks = navLinks.querySelectorAll('a[href^="#"]');
+
+    if ("IntersectionObserver" in window) {
+      const sectionObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+
+            sectionLinks.forEach(function (link) {
+              const matches =
+                link.getAttribute("href") === "#" + entry.target.id;
+
+              link.classList.toggle("active", matches);
+            });
+          });
+        },
+        { rootMargin: "-25% 0px -60% 0px" }
+      );
+
+      sections.forEach(function (section) {
+        sectionObserver.observe(section);
+      });
+    }
+  </script>
+</body>
+</html>
